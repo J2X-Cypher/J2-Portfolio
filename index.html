@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b25">
+  <title>John C. — Aquarium Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home"><span class="mark">J2</span><span>JOHN C.<small>DIGITAL PORTFOLIO</small></span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a></nav>
+    <a class="github" href="https://github.com/J2X-Cypher" target="_blank" rel="noopener">GitHub ↗</a>
+  </header>
+  <main>
+    <section class="aquarium" id="home" aria-label="Interactive aquarium">
+      <canvas id="tank" aria-label="Animated tropical fish, aquatic plants, gravel and a sunken pirate ship"></canvas>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> SINGAPORE · DIGITAL MEDIA & TECHNOLOGY</p>
+        <h1>Creativity<br><em>runs deep.</em></h1>
+        <p class="intro">I'm John C., a digital media student and independent developer exploring the intersection of technology, design and immersive experiences.</p>
+        <a class="primary" href="#projects">Explore my work <span>↘</span></a>
+      </div>
+      <div class="tank-controls" aria-label="Aquarium controls">
+        <span class="tank-caption">The living aquarium <small>Click the water to feed the fish.</small></span>
+        <button id="feed" type="button">Feed fish</button>
+        <button id="pause" type="button" aria-pressed="false">Pause</button>
+      </div>
+      <p id="tank-status" role="status" class="sr-only"></p>
+    </section>
+    <section id="about" class="section about">
+      <div><p class="section-label">ABOUT ME</p><h2>Curiosity meets<br>practical design.</h2></div>
+      <div><p>I am a part-time Bachelor of General Studies student at Singapore University of Social Sciences (SUSS), combining digital media, application development and mobile application development.</p><p>Through JK.CT, I also work in property maintenance and consultancy. I enjoy building applications that solve real problems and make technology approachable.</p></div>
+    </section>
+    <section id="projects" class="section projects">
+      <div class="section-heading"><div><p class="section-label">SELECTED WORK</p><h2>Projects below the surface.</h2></div><p>University projects and independent experiments.</p></div>
+      <div class="projects-grid">
+        <article class="project"><div class="project-art vr"><span class="art-icon">◈</span><span>IMMERSIVE / UNITY</span></div><div class="project-copy"><span class="project-type">VR & AR</span><h3>Jules Verne Interior Design</h3><p>An immersive furniture showroom featuring teleportation and an interactive coin-based challenge.</p><p class="recognition">SUSS Art + Design Showcase · Commendation Award</p><button class="details" data-project="vr">Project details ↗</button></div></article>
+        <article class="project"><div class="project-art mobile"><span class="art-icon">♠</span><span>SWIFTUI / ARKIT</span></div><div class="project-copy"><span class="project-type">iOS DEVELOPMENT</span><h3>Blackjack Boss Hunt</h3><p>A Singapore-themed mobile application combining blackjack mechanics with augmented reality and map experiences.</p><button class="details" data-project="mobile">Project details ↗</button></div></article>
+        <article class="project"><div class="project-art web"><span class="art-icon">▦</span><span>HTML / CSS / JS</span></div><div class="project-copy"><span class="project-type">WEB DEVELOPMENT</span><h3>JK.CT Maintenance Tracker</h3><p>A lightweight maintenance request tracker with priority levels, status updates, filtering and browser storage.</p><a class="details" href="https://j2x-cypher.github.io/Jk-Maintenance-Test/" target="_blank" rel="noopener">Open live demo ↗</a></div></article>
+      </div>
+    </section>
+    <section id="skills" class="section skills"><div><p class="section-label">TOOLKIT</p><h2>Skills & technologies.</h2></div><div class="chips"><span>HTML · CSS · JavaScript</span><span>Python · Flask</span><span>Unity · C#</span><span>SwiftUI · ARKit</span><span>Android · SQLite</span><span>GitHub</span><span>Photography</span><span>Digital media</span></div></section>
+  </main>
+  <footer><span>© John C. · J2 Portfolio</span><a href="#home">Back to the aquarium ↑</a><a href="https://github.com/J2X-Cypher" target="_blank" rel="noopener">GitHub ↗</a></footer>
+  <dialog id="project-dialog" aria-labelledby="project-title"><button class="close" aria-label="Close project details">×</button><p class="section-label" id="project-category"></p><h2 id="project-title"></h2><p id="project-description"></p><p id="project-tools" class="dialog-tools"></p></dialog>
+</body>
+</html>
